@@ -2,7 +2,7 @@
 ## Table of Contents
 - [Introduction](#Introduction)
 - [Overview](#Overview)
-- [T24 Enquiry and Version Setuo](#T24-Setup)
+- [T24 Enquiry and Version Setup](#T24-Setup)
 - [Workbench API Setup](#Workbench-Setup)
 
 ## Introduction
