@@ -1,4 +1,4 @@
-# STRAJ Webservice API Project
+# T24 Webservice API Project
 ## Table of Contents
 - [Introduction](#Introduction)
 - [Overview](#Overview)
